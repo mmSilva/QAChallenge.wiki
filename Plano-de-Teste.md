@@ -1,5 +1,3 @@
-# Plano de Teste
-
 ## Nome do Projeto: QA Challenge
 
 Pessoas Envolvidas / Responsabilidade<br>
